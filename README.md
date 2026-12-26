@@ -26,7 +26,7 @@ Source 2009 / Source MP                     L4D / L4D2 ─> Alien Swarm ─> Por
     ┌─────┴────┐    v                         │               │            │    ├─> Strata Source (P2:CE)
     │          ├──> TF2, CS:S, DoD:S, HL2:DM  │               └──────┬─────┘    │
     │          │     & GMod 13 (64-bit)       │                      v          │
-    │          ├──> Black Mesa & CSO2         │            Dota 2 (S1,2011)    <┤
+    │          ├──> Black Mesa & CSO2         │            Dota 2 (S1,2011) <───┤
     │          ├──> Contagion (2014)          │                      │          │
     │          └──> ZPS, NMRiH, FoF, ...      │                      v          │
     v                                         │            Source 2 (2014)      │
