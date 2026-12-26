@@ -24,11 +24,11 @@ Source 2009 / Source MP                     L4D / L4D2 ─> Alien Swarm ─> Por
  Source 2013 / SDK 2013 / 2025 TF2                            │            ├─> CS:GO ─> Insurgency (2014)
           │         ┌─────────────────────────┐               │            │    │
     ┌─────┴────┐    v                         │               │            │    ├─> Strata Source (P2:CE)
-    │          ├──> TF2, CS:S, DoD:S, HL2:DM  │               └──────┬─────┘    │
+    │          ├─> TF2, CS:S, DoD:S, HL2:DM   │               └──────┬─────┘    │
     │          │     & GMod 13 (64-bit)       │                      v          │
-    │          ├──> Black Mesa & CSO2         │            Dota 2 (S1,2011) <───┤
-    │          ├──> Contagion (2014)          │                      │          │
-    │          └──> ZPS, NMRiH, FoF, ...      │                      v          │
+    │          ├─> Black Mesa & CSO2          │            Dota 2 (S1,2011) <───┤
+    │          ├─> Contagion (2014)           │                      │          │
+    │          └─> ZPS, NMRiH, FoF, ...       │                      v          │
     v                                         │            Source 2 (2014)      │
 NVIDIA Shield (2014)      ┌───────────────────┘                      │          │
 (Lightspeed / Tegra)      │                                          v          │
