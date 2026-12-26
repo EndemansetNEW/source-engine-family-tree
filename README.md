@@ -54,6 +54,7 @@ NinSwitch Portal: CC      │                                 Aperture Desk Job 
 * `─>`, `├─>`, `└─>` — Direct engine fork, port, or successor branch
 * `v` / `^` — Vertical progression or backported engine features (some doesnt have v, > or < so think that they do, majorly seen in the Source 2 section, missing 5 v's and 1 >, CS:GO to TF2 section, missing 1 v)
 * `<─` — Cross-branch asset, code, or engine migration (e.g., Portal 2 / CS:GO → Source 2)
+* `┬` - Step(s) up your game type of progression 
 
 ### Key Branch Notes
 * **GoldSrc (1998):** Heavily modified *Quake* / *Quake II* hybrid engine; spawned third-party forks (*Svengine*, *007: Nightfire*) and open-source reimplementations (*Xash3D / FWGS*).
