@@ -48,3 +48,17 @@ NinSwitch Portal: CC      │                                 Aperture Desk Job 
                           └──────────────────────────────────────────────────────────────────────────────────┘
 ```
 
+## Legend & Notes
+
+### Symbols
+* `─>`, `├─>`, `└─>` — Direct engine fork, port, or successor branch
+* `v` / `^` — Vertical progression or backported engine features
+* `<─` — Cross-branch asset, code, or engine migration (e.g., Portal 2 / CS:GO → Source 2)
+
+### Key Branch Notes
+* **GoldSrc (1998):** Heavily modified *Quake* / *Quake II* hybrid engine; spawned third-party forks (*Svengine*, *007: Nightfire*) and open-source reimplementations (*Xash3D / FWGS*).
+* **Source 2004–2009 (Mainline):** Valve's primary single-player and multiplayer branch (*HL2* → *Orange Box* → *Source MP*), culminating in **SDK 2013** and the **2025 64-bit TF2 / Source MP** updates.
+* **L4D → Portal 2 → CS:GO Branch:** Diverged after *Orange Box* to add multi-threaded rendering, VScript, and new UI systems (*Scaleform* → *Panorama*), later feeding code and tools into **Source 2**.
+* **Mobile / Console ARM Ports (NVIDIA Shield):** Branched from *Source 2013* via NVIDIA's 2014 *Lightspeed / Tegra* Shield port, later reverse-engineered into the community Android port (*nillerusr / ADRD*) and official Nintendo Switch *Portal: Companion Collection*.
+* **Source 2 (2014–Present):** Prototyped on *Left 4 Dead 2* test beds before debuting publicly with *Dota 2 Reborn* (2015), powering *Half-Life: Alyx*, *CS2*, *Deadlock*, and Facepunch's *s&box*.
+
