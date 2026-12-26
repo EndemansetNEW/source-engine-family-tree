@@ -52,7 +52,7 @@ NinSwitch Portal: CC      │                                 Aperture Desk Job 
 
 ### Symbols
 * `─>`, `├─>`, `└─>` — Direct engine fork, port, or successor branch
-* `v` / `^` — Vertical progression or backported engine features (some doesnt have v, > or < so think that they do, majorly seen in the Source 2 section, missing 5 v and 1 >, CS:GO to TF2 section, missing 1 v)
+* `v` / `^` — Vertical progression or backported engine features (some doesnt have v, > or < so think that they do, majorly seen in the Source 2 section, missing 5 v's and 1 >, CS:GO to TF2 section, missing 1 v)
 * `<─` — Cross-branch asset, code, or engine migration (e.g., Portal 2 / CS:GO → Source 2)
 
 ### Key Branch Notes
