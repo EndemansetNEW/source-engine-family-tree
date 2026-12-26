@@ -1,4 +1,4 @@
-please watch this in https://github.com/EndemansetNEW/source-engine-family-tree/blob/main/README.md
+please watch this in https://github.com/EndemansetNEW/source-engine-family-tree/blob/main/README.md / download and read using your local text editor in landscape mode
 ```text
                  ┌─> Xash3D / FWGS (OpenSrc GoldSrc)
                  ├─> Svengine (Sven Co-op)
