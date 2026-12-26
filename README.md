@@ -1,4 +1,3 @@
-'''
                  ┌─> Xash3D / FWGS (OpenSrc GoldSrc)
                  ├─> Svengine (Sven Co-op)
                  ├─> CS Neo (Arcade) / CS Online / CS Nexon
@@ -46,4 +45,4 @@ nillerusr Android         │                          The Lab ─> SteamVR Home
                           │                                          │          │
                           │                                      Deadlock       │
                           └─────────────────────────────────────────────────────┘
-'''
+
