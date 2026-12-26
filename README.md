@@ -33,19 +33,18 @@ Source 2013 / SDK 2013 + 2025 TF2 ┌───────────┐       
     v                                         │            Source 2 (2014) (L4D2S2 as Test Bed)              │
 NVIDIA Shield (2014)      ┌───────────────────┘                      │                                       │
 (Lightspeed / Tegra)      │                                          v                                       │
-    │                     │                               Dota 2 Reborn                                      │
+    │                     │                               Dota 2 Reborn (2015)                               │
     v                     │                                          │                                       │
 nillerusr Android         │                          The Lab ─> SteamVR Home                                 │
 (srceng2017 leak -> ADRD) │                                          │                                       │
-                          │                           Artifact ─> Underlords                                 │
-                          │                                          │                                       │
-                          │                                     HL:A ├─ s&box                                │
-                          │                                          │                                       │
+                          │                           Artifact ─> Underlords                                 │                                                                                                          
+                          │                                     HL:A ├─ s&box                                │                                                                                                           
                           │                                 Aperture Desk Job                                │
                           │                                          │                                       │
                           │                                         CS2 <────────────────────────────────────┤
                           │                                          │                                       │
                           │                                      Deadlock                                    │
                           └──────────────────────────────────────────────────────────────────────────────────┘
+
 ```
 
