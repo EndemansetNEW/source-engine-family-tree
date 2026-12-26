@@ -37,7 +37,7 @@ NVIDIA Shield (2014)      ┌─────────────────
     ├────────────────────┐│                               Dota 2 Reborn (2015)                               │
     v                    ││                                          │                                       │
 nillerusr Android        ││                          The Lab ─> SteamVR Home                                 │
-(srceng2017 leak -> ADRD)││                                          │                                       │
+(srceng2017 leak ─> ADRD)││                                          │                                       │
     ┌────────────────────┘│                           Artifact ─> Underlords                                 │                                                                                                          
     v                     │                                     HL:A ├─ s&box                                │                                                                                                           
 NinSwitch Portal: CC      │                                 Aperture Desk Job                                │
