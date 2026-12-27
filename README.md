@@ -38,8 +38,8 @@ NVIDIA Shield (2014)      ┌─────────────────
     v                    ││                                          │                                       │
 nillerusr Android        ││                          The Lab ─> SteamVR Home                                 │
 (srceng2017 leak ─> ADRD)││                                          │                                       │
-    ┌────────────────────┘│                           Artifact ─> Underlords                                 │                                                                                                          
-    v                     │                                     HL:A ├─ s&box                                │                                                                                                           
+    ┌────────────────────┘│                           Artifact ─> Underlords                                 │
+    v                     │                                     HL:A ├─ s&box                                │
 NinSwitch Portal: CC      │                                 Aperture Desk Job                                │
                           │                                          │                                       │
                           │                                         CS2 <────────────────────────────────────┤
